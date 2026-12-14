@@ -1,7 +1,7 @@
 """Compila o PHOTOMOVE para uma pasta distribuivel no Windows.
 
 Uso:
-    .venv\Scripts\python.exe compilar.py
+    .venv\Scripts\python.exe 7_compilar.py
 
 Saida:
     build\PHOTOMOVE\PHOTOMOVE.exe
@@ -16,7 +16,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent
-ENTRYPOINT = ROOT / "programa.py"
+ENTRYPOINT = ROOT / "8_programa.py"
 BUILD_DIR = ROOT / "build"
 DIST_DIR = BUILD_DIR / "PHOTOMOVE"
 WORK_DIR = ROOT / "build_temp"
